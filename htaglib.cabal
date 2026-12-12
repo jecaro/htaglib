@@ -82,3 +82,4 @@ test-suite tests
     filepath >=1.4 && <2,
     hspec >=2 && <3,
     htaglib,
+    text >=1 && <2.2,
